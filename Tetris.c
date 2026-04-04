@@ -1,6 +1,6 @@
 /*
  * ===========================================================================
- *  tetris.c  -  Tetris Clone
+ *  Tetris.c  -  Tetris Clone
  * ===========================================================================
  *
  *  A Tetris inspired game written in C using the Raylib library for graphics and input.
