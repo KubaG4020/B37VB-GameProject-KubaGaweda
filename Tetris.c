@@ -26,7 +26,6 @@
  *    Escape        - Quit the game
  *
  *  (requires Raylib installed):
- *    gcc tetris.c -o tetris -lraylib -lm
  *
  *  Dependencies:
  *    - Raylib  (https://www.raylib.com)
